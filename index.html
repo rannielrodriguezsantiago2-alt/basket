@@ -1,0 +1,290 @@
+```html
+
+<!DOCTYPE html> <!-- Indica al navegador que este documento está escrito utilizando HTML5. -->
+
+<html lang="es"> <!-- Abre el documento HTML y establece que el idioma principal es español. -->
+
+<head> <!-- Abre la sección de configuración e información de la página. -->
+
+    <meta charset="UTF-8"> <!-- Permite utilizar correctamente letras, tildes, ñ, emojis y otros caracteres especiales. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Hace que la página se adapte correctamente al tamaño de la pantalla, especialmente en celulares. -->
+
+    <title>Ranniel Rodríguez | El MVP</title>
+    <!-- Define el título que aparecerá en la pestaña del navegador. -->
+
+    <!-- Conecta el archivo HTML con el archivo CSS que contiene los estilos de la página. -->
+    <link rel="stylesheet" href="estilo.css">
+    <!-- "rel" indica que es una hoja de estilos y "href" indica el nombre del archivo CSS. -->
+
+</head> <!-- Cierra la sección <head>. -->
+
+<body> <!-- Abre el cuerpo de la página, donde estará todo el contenido visible. -->
+
+    <div class="tarjeta">
+    <!-- Crea un contenedor general para toda la página.
+         "class=tarjeta" permite aplicarle estilos desde el archivo estilo.css. -->
+
+        <header>
+        <!-- Crea la sección de encabezado o presentación principal de la página. -->
+
+            <div class="balon">🏀</div>
+            <!-- Crea un contenedor para mostrar el emoji de balón de baloncesto.
+                 La clase "balon" permite darle estilos con CSS. -->
+
+            <h1>Hola, soy Ranniel Rodríguez</h1>
+            <!-- <h1> es el título principal de la página.
+                 Aquí muestra el nombre de Ranniel Rodríguez. -->
+
+            <h2>El MVP</h2>
+            <!-- <h2> crea un subtítulo que muestra "El MVP". -->
+
+            <p>
+            <!-- Abre un párrafo de texto. -->
+
+                soy amante de baloncesto y disfruto mucho demostrar
+                mi talento en la cancha.
+                <!-- Es el texto que describe la pasión de Ranniel por el baloncesto. -->
+
+            </p>
+            <!-- Cierra el párrafo. -->
+
+            <button onclick="alert('¡Bienvenido al perfil del MVP! 🏀')">
+            <!-- Crea un botón.
+                 "onclick" indica que cuando el usuario haga clic,
+                 se ejecutará la función alert de JavaScript. -->
+
+                Conóceme
+                <!-- Texto que aparecerá dentro del botón. -->
+
+            </button>
+            <!-- Cierra el botón. -->
+
+        </header>
+        <!-- Cierra la sección de encabezado. -->
+
+        <hr>
+        <!-- Crea una línea horizontal para separar visualmente las secciones. -->
+
+        <section class="seccion">
+        <!-- Crea una sección de contenido.
+             La clase "seccion" permite darle diseño mediante CSS. -->
+
+            <h2>Mi galería de baloncesto</h2>
+            <!-- Título de la sección de fotografías. -->
+
+            <div class="galeria">
+            <!-- Crea un contenedor que agrupa todas las imágenes de la galería. -->
+
+                <!-- Puedes cambiar estas imágenes por las que quieras. -->
+                <!-- Este es un comentario y no aparece en la página.
+                     Sirve para dejar una explicación dentro del código. -->
+
+                <img src="foto1.jpg" alt="Ranniel jugando baloncesto">
+                <!-- Muestra la primera imagen.
+                     "src" indica dónde está guardada la imagen.
+                     "alt" proporciona una descripción de la imagen. -->
+
+                <img src="foto2.jpg" alt="Cancha de baloncesto">
+                <!-- Muestra la segunda imagen y proporciona una descripción alternativa. -->
+
+                <img src="foto3.jpg" alt="Balón de baloncesto">
+                <!-- Muestra la tercera imagen relacionada con el baloncesto. -->
+
+                <img src="foto4.jpg" alt="Partido de baloncesto">
+                <!-- Muestra la cuarta imagen relacionada con un partido. -->
+
+            </div>
+            <!-- Cierra el contenedor de la galería. -->
+
+        </section>
+        <!-- Cierra la sección de la galería. -->
+
+        <hr>
+        <!-- Agrega otra línea horizontal para separar la siguiente sección. -->
+
+        <section class="seccion">
+        <!-- Abre una nueva sección con la clase "seccion". -->
+
+            <h2>Sobre mí</h2>
+            <!-- Título de la sección donde se presenta información personal. -->
+
+            <div class="informacion">
+            <!-- Contenedor que agrupa los datos personales. -->
+
+                <div class="dato">
+                <!-- Crea un contenedor para el primer dato. -->
+
+                    <span>🏀</span>
+                    <!-- Muestra un emoji de balón de baloncesto. -->
+
+                    <h3>Deporte favorito</h3>
+                    <!-- Título del primer dato. -->
+
+                    <p>Baloncesto</p>
+                    <!-- Indica cuál es el deporte favorito. -->
+
+                </div>
+                <!-- Cierra el primer dato. -->
+
+
+                <div class="dato">
+                <!-- Crea un contenedor para el segundo dato. -->
+
+                    <span>🏆</span>
+                    <!-- Muestra un emoji de trofeo. -->
+
+                    <h3>Mi objetivo</h3>
+                    <!-- Título del segundo dato. -->
+
+                    <p>Ser el mejor jugador</p>
+                    <!-- Explica el objetivo de Ranniel. -->
+
+                </div>
+                <!-- Cierra el segundo dato. -->
+
+
+                <div class="dato">
+                <!-- Crea un contenedor para el tercer dato. -->
+
+                    <span>🔥</span>
+                    <!-- Muestra un emoji de fuego. -->
+
+                    <h3>Mi estilo</h3>
+                    <!-- Título del tercer dato. -->
+
+                    <p>Disciplina y esfuerzo</p>
+                    <!-- Describe el estilo y los valores del jugador. -->
+
+                </div>
+                <!-- Cierra el tercer dato. -->
+
+            </div>
+            <!-- Cierra el contenedor de información. -->
+
+        </section>
+        <!-- Cierra la sección "Sobre mí". -->
+
+        <hr>
+        <!-- Agrega una línea horizontal para separar la sección de audio. -->
+
+        <section class="seccion">
+        <!-- Abre la sección del audio. -->
+
+            <h2>Mi audio favorito</h2>
+            <!-- Título de la sección de audio. -->
+
+            <p>Una canción para motivarme antes de jugar:</p>
+            <!-- Texto que explica para qué utiliza la canción. -->
+
+            <audio controls>
+            <!-- Crea un reproductor de audio.
+                 "controls" hace que aparezcan los controles de reproducción. -->
+
+                <source src="audio.mp3" type="audio/mpeg">
+                <!-- Indica el archivo de audio que debe reproducir.
+                     "src" indica el nombre del archivo.
+                     "type" indica que es un archivo MP3. -->
+
+                Tu navegador no puede reproducir el audio.
+                <!-- Mensaje que aparecerá si el navegador no puede reproducir el audio. -->
+
+            </audio>
+            <!-- Cierra el reproductor de audio. -->
+
+        </section>
+        <!-- Cierra la sección de audio. -->
+
+        <hr>
+        <!-- Agrega una línea horizontal para separar la sección del video. -->
+
+        <section class="seccion">
+        <!-- Abre la sección del video. -->
+
+            <h2>Mi video destacado</h2>
+            <!-- Título de la sección del video. -->
+
+            <!-- La imagen aparecerá antes de reproducir el video. -->
+
+            <video controls poster="imagenes/portada-video.jpg">
+            <!-- Crea un reproductor de video.
+                 "controls" muestra los controles.
+                 "poster" indica la imagen que aparecerá antes de reproducir el video. -->
+
+                <source src="basket.mp4" type="video/mp4">
+                <!-- Indica el archivo de video que se va a reproducir.
+                     "type" indica que el formato es MP4. -->
+
+            </video>
+            <!-- Cierra el reproductor de video. -->
+
+        </section>
+        <!-- Cierra la sección del video. -->
+
+        <hr>
+        <!-- Agrega una línea horizontal para separar la sección de enlaces. -->
+
+        <section class="seccion">
+        <!-- Abre la sección de enlaces. -->
+
+            <h2>Mis enlaces</h2>
+            <!-- Título de la sección de enlaces. -->
+
+            <p>Visita mis perfiles deportivos:</p>
+            <!-- Texto que invita al usuario a visitar los perfiles. -->
+
+            <div class="enlaces">
+            <!-- Crea un contenedor para organizar los enlaces. -->
+
+                <a href="https://www.youtube.com/watch?v=_Yy0wX8Wmlo" target="_blank">
+                <!-- Crea un enlace hacia YouTube.
+                     "href" contiene la dirección de la página.
+                     "target=_blank" hace que el enlace se abra en una pestaña nueva. -->
+
+                    YouTube
+                    <!-- Texto que el usuario verá como enlace. -->
+
+                </a>
+                <!-- Cierra el enlace de YouTube. -->
+
+
+                <a href="https://www.instagram.com/el_mvp____/" target="_blank">
+                <!-- Crea un enlace hacia el perfil de Instagram.
+                     "href" contiene la dirección del perfil.
+                     "target=_blank" abre Instagram en una pestaña nueva. -->
+
+                    Instagram
+                    <!-- Texto que aparecerá como enlace. -->
+
+                </a>
+                <!-- Cierra el enlace de Instagram. -->
+
+            </div>
+            <!-- Cierra el contenedor de los enlaces. -->
+
+        </section>
+        <!-- Cierra la sección de enlaces. -->
+
+
+        <footer>
+        <!-- Abre el pie de página. Normalmente contiene información final. -->
+
+            <p>© 2026 Ranniel Rodríguez — El MVP</p>
+            <!-- Muestra el símbolo de copyright, el año, el nombre y el título del jugador. -->
+
+            <p>Pasión, disciplina y baloncesto 🏀</p>
+            <!-- Muestra una frase final relacionada con el baloncesto. -->
+
+        </footer>
+        <!-- Cierra el pie de página. -->
+
+    </div>
+    <!-- Cierra el contenedor principal "tarjeta". -->
+
+</body>
+<!-- Cierra el cuerpo de la página. -->
+
+</html>
+<!-- Cierra completamente el documento HTML. -->
+```

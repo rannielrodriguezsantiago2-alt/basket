@@ -1,0 +1,598 @@
+```css
+/* Configuración general */
+/* Este comentario indica que aquí comienza la configuración básica de toda la página. */
+
+* {
+    /* El símbolo * selecciona todos los elementos de la página. */
+
+    margin: 0;
+    /* Elimina el margen exterior predeterminado de todos los elementos. */
+
+    padding: 0;
+    /* Elimina el espacio interior predeterminado de todos los elementos. */
+
+    box-sizing: border-box;
+    /* Hace que el ancho y alto de los elementos incluyan también el padding y el borde. */
+}
+
+
+/* Configuración del cuerpo de la página */
+
+body {
+    /* Selecciona todo el cuerpo de la página. */
+
+    /* Imagen de fondo colocada desde la carpeta imagenes */
+
+    background:
+        linear-gradient(rgba(2, 10, 30, 0.85), rgba(2, 10, 30, 0.90)),
+        url("imagenes/fondo.jpg");
+    /* Coloca una imagen de fondo y encima agrega un degradado oscuro.
+       "url" indica dónde está guardada la imagen.
+       "linear-gradient" crea el degradado.
+       "rgba" permite establecer colores con transparencia. */
+
+    background-size: cover;
+    /* Hace que la imagen de fondo cubra todo el espacio disponible. */
+
+    background-position: center;
+    /* Coloca el centro de la imagen en el centro de la pantalla. */
+
+    background-attachment: fixed;
+    /* Hace que el fondo permanezca fijo mientras se desplaza la página. */
+
+    background-repeat: no-repeat;
+    /* Evita que la imagen de fondo se repita. */
+
+    font-family: Arial, Helvetica, sans-serif;
+    /* Define el tipo de letra utilizado en la página. */
+
+    color: #ffffff;
+    /* Establece el color blanco para el texto. */
+
+    padding: 25px;
+    /* Agrega 25 píxeles de espacio interior alrededor del contenido. */
+}
+
+
+/* Tarjeta principal */
+/* Aquí se configura el contenedor principal de la página. */
+
+.tarjeta {
+    width: 90%;
+    /* La tarjeta ocupará el 90% del ancho disponible. */
+
+    max-width: 950px;
+    /* La tarjeta no podrá superar los 950 píxeles de ancho. */
+
+    margin: auto;
+    /* Centra horizontalmente la tarjeta dentro de la página. */
+
+    background-color: #071a35;
+    /* Establece un color azul oscuro como fondo de la tarjeta. */
+
+    border: 4px solid #ff7b00;
+    /* Crea un borde de 4 píxeles de color naranja. */
+
+    border-radius: 25px;
+    /* Redondea las esquinas de la tarjeta. */
+
+    overflow: hidden;
+    /* Oculta cualquier contenido que se salga de los bordes redondeados. */
+
+    box-shadow: 0 0 30px rgba(255, 123, 0, 0.6);
+    /* Crea una sombra naranja alrededor de la tarjeta. */
+}
+
+
+/* Encabezado */
+/* Aquí se configura la parte superior de la página. */
+
+header {
+    text-align: center;
+    /* Centra horizontalmente todo el texto del encabezado. */
+
+    padding: 45px 25px;
+    /* Agrega espacio interior: 45px arriba y abajo, 25px a los lados. */
+
+    background: linear-gradient(135deg, #06152c, #374b63);
+    /* Crea un fondo degradado entre dos tonos de azul.
+       "135deg" indica la dirección del degradado. */
+}
+
+
+/* Configuración del balón */
+
+.balon {
+    font-size: 75px;
+    /* Hace que el emoji del balón tenga un tamaño de 75 píxeles. */
+
+    margin-bottom: 10px;
+    /* Agrega 10 píxeles de espacio debajo del balón. */
+
+    animation: rebotar 1.5s infinite alternate;
+    /* Aplica la animación llamada "rebotar".
+       Dura 1.5 segundos.
+       "infinite" hace que se repita continuamente.
+       "alternate" hace que vaya y vuelva. */
+}
+
+
+/* Creación de la animación del balón */
+
+@keyframes rebotar {
+    /* Define una animación llamada "rebotar". */
+
+    from {
+        /* Indica el estado inicial de la animación. */
+
+        transform: translateY(0);
+        /* El balón comienza en su posición normal. */
+    }
+
+    to {
+        /* Indica el estado final de la animación. */
+
+        transform: translateY(-15px);
+        /* Mueve el balón 15 píxeles hacia arriba. */
+    }
+}
+
+
+/* Título principal */
+
+header h1 {
+    /* Selecciona el h1 que está dentro del header. */
+
+    color: #ffffff;
+    /* Coloca el título en color blanco. */
+
+    font-size: 42px;
+    /* Establece el tamaño del título en 42 píxeles. */
+
+    margin-bottom: 8px;
+    /* Agrega 8 píxeles de espacio debajo del título. */
+}
+
+
+/* Subtítulo */
+
+header h2 {
+    /* Selecciona el h2 que está dentro del header. */
+
+    color: #ff8c00;
+    /* Coloca el subtítulo en color naranja. */
+
+    font-size: 32px;
+    /* Establece el tamaño del subtítulo en 32 píxeles. */
+
+    text-transform: uppercase;
+    /* Convierte el texto en letras mayúsculas. */
+
+    margin-bottom: 15px;
+    /* Agrega 15 píxeles de espacio debajo del subtítulo. */
+}
+
+
+/* Párrafo del encabezado */
+
+header p {
+    /* Selecciona los párrafos que están dentro del header. */
+
+    font-size: 19px;
+    /* Establece el tamaño del texto en 19 píxeles. */
+
+    line-height: 1.6;
+    /* Aumenta el espacio entre las líneas del texto. */
+
+    margin-bottom: 25px;
+    /* Agrega 25 píxeles de espacio debajo del párrafo. */
+}
+
+
+/* Botón */
+
+button {
+    /* Selecciona todos los botones de la página. */
+
+    background-color: #ff7b00;
+    /* Coloca el fondo del botón en color naranja. */
+
+    color: #ffffff;
+    /* Coloca el texto del botón en color blanco. */
+
+    border: none;
+    /* Elimina el borde predeterminado del botón. */
+
+    padding: 14px 32px;
+    /* Agrega espacio interior: 14px arriba/abajo y 32px a los lados. */
+
+    font-size: 18px;
+    /* Establece el tamaño del texto del botón. */
+
+    font-weight: bold;
+    /* Hace que el texto aparezca en negrita. */
+
+    border-radius: 30px;
+    /* Hace que el botón tenga las esquinas muy redondeadas. */
+
+    cursor: pointer;
+    /* Cambia el cursor a una mano cuando se coloca sobre el botón. */
+
+    transition: 0.3s;
+    /* Hace que los cambios visuales del botón sean suaves durante 0.3 segundos. */
+}
+
+
+/* Efecto cuando colocamos el mouse sobre el botón */
+
+button:hover {
+    /* ":hover" significa que estas reglas se aplican cuando el mouse pasa sobre el botón. */
+
+    background-color: #ffffff;
+    /* Cambia el fondo del botón a blanco. */
+
+    color: #ff7b00;
+    /* Cambia el texto del botón a naranja. */
+
+    transform: scale(1.08);
+    /* Hace que el botón aumente ligeramente de tamaño. */
+}
+
+
+/* Líneas separadoras */
+
+hr {
+    /* Selecciona las líneas horizontales <hr>. */
+
+    border: none;
+    /* Elimina el borde predeterminado. */
+
+    height: 2px;
+    /* Define una altura de 2 píxeles. */
+
+    background-color: #ff7b00;
+    /* Coloca la línea en color naranja. */
+
+    margin: 0 35px;
+    /* Agrega 35 píxeles de espacio a la izquierda y derecha. */
+}
+
+
+/* Secciones */
+
+.seccion {
+    /* Selecciona todos los elementos que tienen la clase "seccion". */
+
+    padding: 40px;
+    /* Agrega 40 píxeles de espacio interior. */
+
+    text-align: center;
+    /* Centra el contenido de las secciones. */
+}
+
+
+.seccion h2 {
+    /* Selecciona los títulos h2 dentro de las secciones. */
+
+    color: #ff8c00;
+    /* Coloca los títulos en color naranja. */
+
+    font-size: 30px;
+    /* Define el tamaño de los títulos. */
+
+    margin-bottom: 25px;
+    /* Agrega espacio debajo de los títulos. */
+}
+
+
+.seccion p {
+    /* Selecciona los párrafos dentro de las secciones. */
+
+    font-size: 18px;
+    /* Define el tamaño del texto. */
+
+    margin-bottom: 20px;
+    /* Agrega espacio debajo de los párrafos. */
+}
+
+
+/* Galería */
+
+.galeria {
+    /* Selecciona el contenedor de la galería. */
+
+    display: grid;
+    /* Activa el sistema de diseño CSS Grid. */
+
+    grid-template-columns: repeat(2, 1fr);
+    /* Crea 2 columnas del mismo tamaño. */
+
+    gap: 15px;
+    /* Deja 15 píxeles de espacio entre las imágenes. */
+}
+
+
+.galeria img {
+    /* Selecciona todas las imágenes dentro de la galería. */
+
+    width: 100%;
+    /* Hace que cada imagen ocupe todo el ancho de su columna. */
+
+    height: auto;
+    /* Mantiene la proporción original de la imagen. */
+
+    object-fit: cover;
+    /* Hace que la imagen cubra el espacio disponible sin deformarse. */
+
+    border-radius: 15px;
+    /* Redondea las esquinas de las imágenes. */
+
+    border: 3px solid #ff7b00;
+    /* Coloca un borde naranja de 3 píxeles. */
+
+    transition: 0.4s;
+    /* Hace que los cambios de la imagen sean suaves. */
+}
+
+
+/* Efecto de las imágenes cuando pasamos el mouse */
+
+.galeria img:hover {
+    /* Se ejecuta cuando el mouse pasa sobre una imagen. */
+
+    transform: scale(1.04);
+    /* Aumenta ligeramente el tamaño de la imagen. */
+
+    box-shadow: 0 0 20px #ff7b00;
+    /* Agrega un brillo naranja alrededor de la imagen. */
+}
+
+
+/* Información personal */
+
+.informacion {
+    /* Selecciona el contenedor que contiene los datos personales. */
+
+    display: grid;
+    /* Utiliza CSS Grid para organizar los elementos. */
+
+    grid-template-columns: repeat(3, 1fr);
+    /* Crea 3 columnas del mismo tamaño. */
+
+    gap: 20px;
+    /* Deja 20 píxeles de espacio entre las columnas. */
+}
+
+
+.dato {
+    /* Selecciona cada tarjeta de información personal. */
+
+    background-color: #102e55;
+    /* Coloca un fondo azul oscuro. */
+
+    padding: 25px 15px;
+    /* Agrega espacio interior de 25px arriba/abajo y 15px a los lados. */
+
+    border-radius: 15px;
+    /* Redondea las esquinas. */
+
+    border-bottom: 5px solid #ff7b00;
+    /* Coloca un borde naranja de 5 píxeles en la parte inferior. */
+
+    transition: 0.3s;
+    /* Hace suaves los cambios producidos por efectos. */
+}
+
+
+.dato:hover {
+    /* Se activa cuando el mouse pasa sobre una tarjeta de información. */
+
+    transform: translateY(-8px);
+    /* Mueve la tarjeta 8 píxeles hacia arriba. */
+}
+
+
+.dato span {
+    /* Selecciona los emojis que están dentro de los datos. */
+
+    font-size: 45px;
+    /* Aumenta el tamaño de los emojis a 45 píxeles. */
+}
+
+
+.dato h3 {
+    /* Selecciona los títulos h3 de los datos. */
+
+    color: #ff8c00;
+    /* Coloca los títulos en color naranja. */
+
+    margin: 12px 0;
+    /* Agrega 12 píxeles de margen arriba y abajo. */
+}
+
+
+.dato p {
+    /* Selecciona los párrafos dentro de los datos. */
+
+    margin: 0;
+    /* Elimina el margen predeterminado del párrafo. */
+}
+
+
+/* Audio y video */
+
+audio {
+    /* Selecciona el reproductor de audio. */
+
+    width: 80%;
+    /* Hace que el audio ocupe el 80% del ancho disponible. */
+
+    max-width: 650px;
+    /* Evita que el reproductor sea demasiado grande. */
+}
+
+
+video {
+    /* Selecciona el reproductor de video. */
+
+    display: block;
+    /* Hace que el video se comporte como un elemento de bloque. */
+
+    width: 90%;
+    /* El video ocupa el 90% del ancho disponible. */
+
+    max-width: 700px;
+    /* El video no puede superar los 700 píxeles de ancho. */
+
+    margin: auto;
+    /* Centra el video horizontalmente. */
+
+    border-radius: 18px;
+    /* Redondea las esquinas del video. */
+
+    border: 4px solid #ff7b00;
+    /* Coloca un borde naranja de 4 píxeles. */
+}
+
+
+/* Enlaces */
+
+.enlaces {
+    /* Selecciona el contenedor que contiene los enlaces. */
+
+    display: flex;
+    /* Activa Flexbox para organizar los enlaces. */
+
+    justify-content: center;
+    /* Centra los enlaces horizontalmente. */
+
+    gap: 20px;
+    /* Deja 20 píxeles de espacio entre los enlaces. */
+}
+
+
+.enlaces a {
+    /* Selecciona los enlaces <a> que están dentro de .enlaces. */
+
+    background-color: #ff7b00;
+    /* Coloca un fondo naranja. */
+
+    color: #ffffff;
+    /* Coloca el texto en blanco. */
+
+    text-decoration: none;
+    /* Elimina el subrayado predeterminado de los enlaces. */
+
+    padding: 12px 25px;
+    /* Agrega espacio interior al enlace. */
+
+    border-radius: 25px;
+    /* Redondea las esquinas del enlace. */
+
+    font-weight: bold;
+    /* Coloca el texto en negrita. */
+
+    transition: 0.3s;
+    /* Hace suaves los cambios de estilo. */
+}
+
+
+.enlaces a:hover {
+    /* Se activa cuando el mouse pasa sobre un enlace. */
+
+    background-color: #ffffff;
+    /* Cambia el fondo a blanco. */
+
+    color: #ff7b00;
+    /* Cambia el texto a naranja. */
+}
+
+
+/* Pie de página */
+
+footer {
+    /* Selecciona el pie de página. */
+
+    background-color: #ff7b00;
+    /* Coloca un fondo naranja. */
+
+    color: #ffffff;
+    /* Coloca el texto en blanco. */
+
+    text-align: center;
+    /* Centra el texto. */
+
+    padding: 25px;
+    /* Agrega 25 píxeles de espacio interior. */
+
+    font-size: 17px;
+    /* Define el tamaño del texto. */
+
+    line-height: 1.7;
+    /* Aumenta el espacio entre las líneas del texto. */
+}
+
+
+/* Diseño para celulares */
+
+@media screen and (max-width: 700px) {
+    /* Estas reglas se aplican cuando la pantalla tiene 700 píxeles de ancho o menos.
+       Esto permite que la página sea responsive y se vea mejor en celulares. */
+
+    body {
+        padding: 10px;
+        /* Reduce el espacio alrededor de la página en pantallas pequeñas. */
+    }
+
+
+    .tarjeta {
+        width: 100%;
+        /* Hace que la tarjeta ocupe todo el ancho disponible del celular. */
+    }
+
+
+    header h1 {
+        font-size: 30px;
+        /* Reduce el tamaño del título principal para que quepa mejor en el celular. */
+    }
+
+
+    header h2 {
+        font-size: 25px;
+        /* Reduce el tamaño del subtítulo en pantallas pequeñas. */
+    }
+
+
+    .galeria {
+        grid-template-columns: 1fr;
+        /* Cambia la galería de 2 columnas a 1 sola columna. */
+    }
+
+
+    .informacion {
+        grid-template-columns: 1fr;
+        /* Coloca los datos personales uno debajo del otro. */
+    }
+
+
+    .seccion {
+        padding: 30px 18px;
+        /* Reduce el espacio interior de las secciones para celulares. */
+    }
+
+
+    audio,
+    video {
+        width: 100%;
+        /* Hace que el audio y video ocupen todo el ancho disponible. */
+    }
+
+
+    .enlaces {
+        flex-direction: column;
+        /* Coloca los enlaces uno debajo del otro en celulares. */
+    }
+
+}
+<!-- Fin de las reglas para pantallas pequeñas. -->
+```
